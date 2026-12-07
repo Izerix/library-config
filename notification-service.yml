@@ -2,5 +2,5 @@ server:
   port: 8083
 
 notification:
-  reminder-days-before: 3
+  reminder-days-before: 4
   enabled: true
